@@ -1,0 +1,10 @@
+fitz
+google_api_python_client
+openai
+openpyxl
+pandas
+protobuf
+PyPDF2
+python-dotenv
+streamlit
+tiktoken
